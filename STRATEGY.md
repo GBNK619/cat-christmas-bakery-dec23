@@ -35,3 +35,5 @@ no image libraries, byte-stable output on every run.
 - Writes to `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output`), creating the
   directory recursively.
 - Original artwork drawn from scratch; no third-party imagery.
+
+Validated locally before submission.
